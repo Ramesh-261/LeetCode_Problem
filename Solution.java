@@ -26,7 +26,7 @@ class Solution {
 
 
 //===========================================================================
-
+//Optimize Code Less Time Complexity
 class Solution1 {
     public int countPairs(List<Integer> nums, int target) {
         Collections.sort(nums);
